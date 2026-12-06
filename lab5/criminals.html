@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Реестр - Чернота уголовников</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="registry.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="index.html">Чернота уголовников</a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="criminals.html" aria-current="page">Реестр</a>
+        <a href="dossier.html">Досье</a>
+        <a href="report.html">Сообщить сведения</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    <h1>Реестр особо опасных</h1>
+    <p class="page__lead">Уровень опасности указан по шкале от 1 до 10. Открыто досье по делу №1.</p>
+    <p id="registry-status" class="page__lead" role="status">Загружаем реестр…</p>
+    <section class="case-grid" aria-label="Дела в реестре"></section>
+    <template id="case-template">
+      <article class="case-card">
+        <p class="case-card__number"></p>
+        <h2></h2>
+        <dl class="case-card__details">
+          <div><dt>Обвинение</dt><dd class="case-card__charge"></dd></div>
+          <div><dt>Статус</dt><dd class="case-card__status"></dd></div>
+          <div><dt>Опасность</dt><dd class="risk"></dd></div>
+        </dl>
+        <a class="case-card__link" href="dossier.html">Открыть досье</a>
+      </article>
+    </template>
+  </main>
+  <footer class="site-footer">
+    <p>Чернота уголовников - Учебный архив</p>
+  </footer>
+</body>
+</html>
